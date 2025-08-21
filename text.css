@@ -1,0 +1,169 @@
+* {
+        margin: 0px;
+        padding: 0px;
+    }
+
+    body {
+        background-color: rgb(1, 1, 48);
+        color: white;
+        font-family: "Poppins", sans-serif;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-color: rgb(17, 17, 83);
+        height: 85px;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 0 23px;
+        list-style: none;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: white;
+    }
+
+    nav ul li a:hover {
+        font-size: 1.1rem;
+        color: rgb(182, 182, 234);
+    }
+
+    main hr {
+        border: none;
+        background-color: #9c97f1;
+        height: 1.2px;
+        margin: 60px 84px;
+    }
+
+    .left {
+        font-size: 1.5rem;
+    }
+
+    .firstSection {
+        justify-content: space-around;
+        display: flex;
+        align-items: center;
+        margin: 80px 0;
+    }
+
+    .firstSection>div {
+        width: 30%;
+    }
+
+    .leftSection {
+        /*background-color: red;*/
+        font-size: 2.3rem;
+        /*margin: 70px 0;*/
+    }
+
+    .leftSection .buttons{
+        padding: 50px 0;
+    }
+
+    .leftSection .btn {
+    padding: 12px;
+    border: 2px white solid;
+    border-radius: 6px;
+    color: white;
+    background-color: #222282;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+    .rightSection img {
+        width: 80%;
+
+    }
+
+    .purple {
+        color: rgb(154, 99, 205);
+    }
+
+    .textGray {
+        color: gray;
+    }
+
+    #element {
+        color: rgb(154, 99, 205);
+    }
+
+    .secondSection {
+        width: 80vw;
+        margin: auto;
+        height: 80vh;
+    }
+
+    .secondSection h1 {
+        font-size: 1.9rem;
+    }
+
+    .secondSection .box {
+        background-color: white;
+        width: 80vw;
+        height: 2px;
+        margin: 56px 0;
+        display: flex;
+    }
+
+    .secondSection .vertical {
+        background-color: white;
+        width: 1px;
+        height: 93px;
+        margin: 0px 150px;
+    }
+
+    .imageTop {
+        width: 43px;
+        position: relative;
+        top: -48px;
+        left: -20px;
+    }
+
+    .vertical-title {
+        position: relative;
+        top: 50px;
+        width: 150px;
+        font-size: 17px;
+    }
+
+    .vertical-desc {
+        position: relative;
+        top: 70px;
+        width: 150px;
+        color: gray;
+        font-size: 14px;
+    }
+
+    footer{
+        background-color: #26263d;
+        /*height: 234px;*/
+    }
+
+    .footer{
+        display: flex;
+        padding: 23px 122px;
+        justify-content: space-evenly;
+    }
+
+    .footer ul{
+        list-style: none;
+    }
+
+    .footer > div{
+        width: 220px;
+    }
+
+    footer .footer-rights{
+        text-align: center;
+        color: gray;
+        padding: 12px 0;
+    }
